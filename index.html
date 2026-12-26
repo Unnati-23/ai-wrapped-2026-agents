@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Wrapped 2026: The Honest AI Agents Cheat Sheet | AI with Unnati</title>
+<meta name="description" content="AI Wrapped 2026, Episode 2: the AI agents and automation tools of 2026 ranked S to D by Unnati Tripathi. OpenClaw, Claude Cowork, Moltbook, OpenAI Codex, Perplexity Computer, Grok Build, Google Antigravity 2.0, Gemini Spark, ChatGPT Work, Claude Duet, OpenAI Dots, Meta Muse, Grok Bot, n8n 3.0, Fish Audio Agents, MedGemma 2 and OpenAI Skydive.">
+<meta name="theme-color" content="#D02B2F">
+<meta property="og:title" content="AI Wrapped 2026: the honest AI agents cheat sheet">
+<meta property="og:description" content="17 AI agents and automation tools of 2026 ranked S to D: what each one does, what it costs, and which are worth paying for. By @aiwithunnati">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#D02B2F;
+    --red-deep:#B32226;
+    --cream:#FFF8E7;
+    --cream-2:#FAEEDC;
+    --sage-bg:#F3F0DE;
+    --sage:#7F9478;
+    --ink:#1E1E1E;
+    --ink-soft:#4A4644;
+    --line:#E7DDC9;
+    --code:#1A1714;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .display{font-family:"Anton","Impact","Arial Narrow Bold",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+  .eyebrow{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:15px;color:var(--red)}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header.site{border-bottom:2px solid var(--line);padding:28px 0 20px;text-align:center}
+  header.site .brand{font-size:clamp(28px,6vw,40px);color:var(--red);text-decoration:none}
+  header.site nav{margin-top:12px;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 26px;font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:0 16px}
+  header.site nav a{text-decoration:none;color:var(--ink-soft)}
+  header.site nav a:hover{color:var(--red)}
+
+  /* Hero */
+  .hero{background:var(--red);color:var(--cream);padding:60px 0 54px}
+  .byline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;font-size:17px}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:7px 14px;text-decoration:none;font-family:"Anton","Impact",sans-serif;letter-spacing:.12em;font-size:14px;text-transform:uppercase;color:var(--cream)}
+  .chip:hover{background:rgba(255,255,255,.24)}
+  .chip svg{width:14px;height:14px}
+  .tag{display:inline-block;margin-top:30px;background:var(--cream);color:var(--red);padding:9px 16px 7px;font-size:16px;letter-spacing:.14em}
+  .hero h1{font-size:clamp(46px,11vw,98px);margin:20px 0 24px;max-width:13ch}
+  .hero p.lede{font-size:clamp(19px,2.6vw,23px);max-width:46ch;margin:0;color:#FFF3E6}
+  .hero-cta{margin-top:34px;background:var(--cream);color:var(--ink);padding:24px 24px 22px;border-left:6px solid var(--ink);max-width:660px}
+  .hero-cta .label{font-weight:700;font-size:16px}
+  .hero-cta .label strong{color:var(--red)}
+  .hero-cta p{margin:6px 0 16px;font-size:17px;color:var(--ink-soft)}
+
+  /* Sections */
+  section.block{padding:66px 0 6px}
+  section.block h2{font-size:clamp(36px,7vw,58px);margin:12px 0 16px}
+  .intro{max-width:62ch;color:var(--ink-soft);margin:0 0 28px}
+
+  .why{background:var(--sage-bg);border-left:6px solid var(--sage);padding:24px 26px;margin:0}
+  .why .eyebrow{color:var(--sage)}
+  .why p{margin:8px 0 0}
+  .why a{color:var(--red);font-weight:700}
+
+  /* Feature strip */
+  .flow{display:grid;gap:0;border:2px solid var(--ink);background:#fff}
+  .flow div{padding:18px 20px;border-bottom:2px solid var(--ink)}
+  .flow div:last-child{border-bottom:0}
+  .flow b{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:20px;color:var(--red);margin-bottom:2px}
+
+  /* Buttons */
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn{display:inline-block;background:var(--red);color:var(--cream);text-decoration:none;font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:16px;padding:14px 20px 12px;border:0;cursor:pointer;transition:background .15s}
+  .btn:hover{background:var(--red-deep)}
+  .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:var(--cream)}
+
+  /* Topic map */
+  .map{display:grid;gap:16px}
+  .cluster{background:#fff;border:2px solid var(--ink);padding:20px 20px 16px}
+  .cluster h4{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:21px;margin:0 0 4px}
+  .cluster p{margin:0 0 10px;color:var(--ink-soft);font-size:16px}
+  .cluster ol{list-style:none;padding:0;margin:0}
+  .cluster li{border-top:1.5px solid var(--line)}
+  .cluster li a{display:flex;gap:12px;align-items:baseline;padding:9px 0;text-decoration:none;font-weight:700;font-size:17px}
+  .cluster li a:hover{color:var(--red)}
+  .cluster li span{font-family:"Anton","Impact",sans-serif;color:var(--red);font-size:18px;min-width:26px;font-weight:400}
+
+  /* Topic cards */
+  .proj{background:#fff;border:3px solid var(--ink);padding:26px 20px;margin:0 0 30px;scroll-margin-top:16px}
+  .proj .ptag{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  .proj .ptag span{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:12.5px;padding:4px 9px 3px;background:var(--ink);color:var(--cream)}
+  .proj .ptag span.r{background:var(--red)}
+  .proj .ptag span.s{background:var(--sage)}
+  .proj h3{font-size:clamp(34px,7.5vw,54px);margin:4px 0 10px;line-height:1}
+  .proj .one{font-size:clamp(18px,2.4vw,21px);margin:0 0 16px;font-weight:500}
+  .proj h4{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:20px;margin:24px 0 6px}
+  .proj p{margin:0 0 10px}
+  .proj a{color:var(--red);font-weight:700}
+  .proj .pwhy{background:var(--cream-2);border-left:4px solid var(--red);padding:12px 16px;margin:0}
+  .now{list-style:none;padding:0;margin:6px 0 0;border:2px solid var(--ink)}
+  .now li{padding:12px 14px;border-bottom:1.5px solid var(--line);font-size:16.5px}
+  .now li:last-child{border-bottom:0}
+  .now b{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;color:var(--red);margin-right:6px}
+  .learn{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+  .learn li{padding:10px 12px 10px 38px;background:var(--cream);position:relative;font-size:16px}
+  .learn li::before{content:"✓";position:absolute;left:12px;top:9px;color:var(--red);font-weight:700}
+  .warn{background:#fff;border:3px solid var(--red);padding:14px 16px;margin:14px 0 0;font-size:16px}
+  .warn b{color:var(--red)}
+
+  /* Research papers */
+  .papers{display:grid;gap:12px;margin-top:6px}
+  .paper{background:var(--cream);border:2px solid var(--ink);padding:16px 18px;font-size:16px}
+  .paper.main{background:var(--ink);color:var(--cream)}
+  .paper span{display:block}
+  .paper .plabel{display:inline-block;font-family:"Anton","Impact",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px;padding:3px 8px 2px;background:var(--ink);color:var(--cream);margin-bottom:10px}
+  .paper.main .plabel{background:var(--red)}
+  .proj .paper a.ptitle{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;font-size:21px;line-height:1.15;color:var(--ink);text-decoration:none}
+  .proj .paper.main a.ptitle{color:var(--cream)}
+  .proj .paper a.ptitle::after{content:" ↗";color:var(--red)}
+  .proj .paper a.ptitle:hover{color:var(--red)}
+  .paper .pmeta{font-size:14.5px;font-weight:700;margin:6px 0;color:var(--ink-soft)}
+  .paper.main .pmeta{color:#D9CDB8}
+  .paper .pread{margin-top:10px;padding-top:10px;border-top:1.5px solid rgba(255,248,231,.22);font-size:15px}
+  .proj .paper.main .pread a{color:#FF8A7A}
+
+  /* Paper reading list */
+  .plist{list-style:none;padding:0;margin:0;border-top:3px solid var(--ink)}
+  .plist li{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:16px 0;border-bottom:1.5px solid var(--line)}
+  .plist li:last-child{border-bottom:3px solid var(--ink)}
+  .plist .pn{font-family:"Anton","Impact",sans-serif;font-size:34px;line-height:1;color:var(--red)}
+  .plist .ptopic{display:block;font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:13px;color:var(--ink-soft)}
+  .plist a{display:block;font-weight:700;font-size:18px;line-height:1.35;color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px;margin:2px 0 3px}
+  .plist a:hover{color:var(--red)}
+  .plist em{font-style:normal;font-size:15px;color:var(--ink-soft)}
+  .passes{list-style:none;padding:0;margin:10px 0 0;counter-reset:p}
+  .passes li{counter-increment:p;position:relative;padding:6px 0 6px 34px}
+  .passes li::before{content:counter(p);position:absolute;left:0;top:4px;font-family:"Anton","Impact",sans-serif;font-size:22px;color:var(--sage)}
+
+  /* Resource list */
+  .res{list-style:none;padding:0;margin:8px 0 0;border-top:2px solid var(--ink)}
+  .res li{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:start;padding:11px 0;border-bottom:1.5px solid var(--line);font-size:16px}
+  .res li:last-child{border-bottom:2px solid var(--ink)}
+  .kind{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;padding:4px 0 3px;text-align:center;background:var(--ink);color:var(--cream);margin-top:2px}
+  .kind.watch{background:var(--red)}
+  .kind.try{background:var(--sage)}
+  .res a{color:var(--ink);font-weight:700;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+  .res a:hover{color:var(--red)}
+  .res em{font-style:normal;color:var(--ink-soft)}
+  .track{display:block;margin-top:16px;padding:10px 14px;background:var(--cream-2);border-left:4px solid var(--red);font-size:16px}
+
+  /* Pick your lane */
+  .pick{display:grid;gap:0;border:2px solid var(--ink);background:#fff;margin-bottom:26px}
+  .pick div{padding:18px 18px;border-bottom:2px solid var(--ink)}
+  .pick div:last-child{border-bottom:0}
+  .pick b{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:20px;color:var(--red);margin-bottom:4px}
+  .pick p{margin:0 0 8px;font-size:15.5px;color:var(--ink-soft)}
+  .pick .order{display:flex;flex-wrap:wrap;gap:6px}
+  .pick .order a{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:13px;padding:4px 8px 3px;background:var(--ink);color:var(--cream);text-decoration:none}
+  .pick .order a:hover{background:var(--red)}
+
+  .note{background:#fff;border:2px solid var(--ink);padding:18px 20px;margin:12px 0}
+  .note b{color:var(--red)}
+  .note a{color:var(--red);font-weight:700}
+
+  /* CTA band */
+  .cta-band{background:var(--red);padding:66px 0;margin-top:76px}
+  .cta-card{background:var(--cream);padding:32px 26px 30px}
+  .cta-card h3{font-size:clamp(30px,6vw,46px);margin:10px 0 14px}
+  .cta-card p{margin:0 0 20px;color:var(--ink-soft);max-width:56ch}
+
+  footer.site{padding:52px 0 58px;text-align:center;color:var(--ink-soft);font-size:16px}
+  footer.site .name{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:26px;color:var(--ink)}
+  footer.site .title{margin:4px 0 12px}
+  footer.site a{color:var(--red);font-weight:700;text-decoration:none}
+  footer.site .fine{margin:22px auto 0;font-size:13px;max-width:60ch}
+  footer.site .copy{margin-top:18px;font-size:15px}
+
+  .totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--cream);font-family:"Anton","Impact",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:13px;padding:10px 12px 8px;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--red)}
+
+  @media (min-width:760px){
+    .wrap{padding:0 24px}
+    .flow{grid-template-columns:repeat(5,1fr)}
+    .flow div{border-bottom:0;border-right:2px solid var(--ink)}
+    .flow div:last-child{border-right:0}
+    .map{grid-template-columns:1fr 1fr}
+    .proj{padding:32px 30px}
+    .learn{grid-template-columns:1fr 1fr}
+    .papers{grid-template-columns:3fr 2fr}
+    .papers.one{grid-template-columns:1fr}
+    .pick{grid-template-columns:1fr 1fr}
+    .pick div:nth-child(odd){border-right:2px solid var(--ink)}
+    .pick div:nth-last-child(-n+2){border-bottom:0}
+  }
+  @media (max-width:520px){
+    body{font-size:17px}
+    .res li{grid-template-columns:1fr;gap:4px}
+    .kind{justify-self:start;padding:4px 9px 3px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  /* Tier list */
+  .tl{display:flex;align-items:center;justify-content:center;font-family:"Anton","Impact",sans-serif;color:#fff;line-height:1}
+  .tl.s,.tb.s{background:var(--red)}
+  .tl.a,.tb.a{background:#DD8A2E}
+  .tl.b,.tb.b{background:var(--sage)}
+  .tl.c,.tb.c{background:var(--ink-soft)}
+  .tl.d,.tb.d{background:#A1988C}
+  .tiers{border:2px solid var(--ink);background:#fff}
+  .tier{display:grid;grid-template-columns:70px 1fr;border-bottom:2px solid var(--ink)}
+  .tier:last-child{border-bottom:0}
+  .tier .tl{font-size:46px}
+  .tier .row{padding:12px 12px 14px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+  .tier .cap{flex-basis:100%;margin:0 0 2px;font-size:14.5px;color:var(--ink-soft)}
+  .tier .cap b{color:var(--ink)}
+  .tier .row a{display:inline-block;padding:7px 10px 6px;border:2px solid var(--ink);background:var(--cream);text-decoration:none;font-weight:700;font-size:15.5px;line-height:1.2;color:var(--ink)}
+  .tier .row a small{display:block;font-weight:500;font-size:12.5px;color:var(--ink-soft)}
+  .tier .row a:hover{background:var(--ink);color:var(--cream)}
+  .tier .row a:hover small{color:#D9CDB8}
+
+  /* Cheat sheet table */
+  .sheet-wrap{overflow-x:auto;border:2px solid var(--ink);background:#fff;-webkit-overflow-scrolling:touch}
+  table.sheet{border-collapse:collapse;width:100%;min-width:780px;font-size:15px;line-height:1.4}
+  .sheet th{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:13px;text-align:left;background:var(--ink);color:var(--cream);padding:10px 12px;white-space:nowrap}
+  .sheet td{padding:10px 12px;border-top:1.5px solid var(--line);vertical-align:top}
+  .sheet tr:nth-child(even) td{background:#FFFCF4}
+  .sheet td.n{font-family:"Anton","Impact",sans-serif;color:var(--red);font-size:17px}
+  .sheet td a{font-weight:700;color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+  .sheet td.p{white-space:nowrap}
+  .tb{display:inline-block;min-width:30px;text-align:center;font-size:17px;padding:4px 6px 3px}
+  .hint{font-size:14px;color:var(--ink-soft);margin:8px 0 0}
+
+  /* Verdict strip on each card */
+  .verdict{display:grid;grid-template-columns:62px 1fr;margin:14px 0 6px;border:2px solid var(--ink)}
+  .verdict .tl{font-size:40px}
+  .verdict p{margin:0;padding:12px 14px;background:var(--cream);font-size:17.5px;font-weight:700;line-height:1.4}
+  .verdict p span{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;color:var(--ink-soft);margin-bottom:2px}
+
+  /* Episode 2 teaser */
+  .teaser{background:var(--code);color:var(--cream);padding:26px 22px 24px;border-left:6px solid var(--red);margin-top:34px}
+  .teaser .eyebrow{color:#FF8A7A}
+  .teaser h3{font-size:clamp(26px,5vw,38px);margin:8px 0 10px;color:var(--cream)}
+  .teaser p{margin:0 0 16px;color:#F1E6D2}
+
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;background:var(--cream-2);padding:1px 6px;color:var(--ink)}
+  @media (min-width:760px){ .tier{grid-template-columns:86px 1fr} }
+  .pick .order{padding:0;border:0!important}
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <a class="brand display" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">AI with Unnati</a>
+  <nav aria-label="Guide sections">
+    <a href="#tiers">Tier list</a>
+    <a href="#sheet">Cheat sheet</a>
+    <a href="#tools">All 17</a>
+    <a href="#pick">Pick by job</a>
+    <a href="#money">Worth paying?</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="byline">
+      <span>A free guide by <strong>Unnati Tripathi</strong></span>
+      <a class="chip" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        @aiwithunnati
+      </a>
+    </div>
+    <span class="tag display">AI Wrapped 2026 · Episode 2</span>
+    <h1 class="display">The honest AI agents cheat sheet.</h1>
+    <p class="lede">Most AI agents launched in 2026 sound revolutionary, but very few are actually worth paying for. So here's my honest ranking of the year's AI agents and automation tools, from January to December: 17 tools from Anthropic, OpenAI, Google, Meta, Perplexity, SpaceXAI, n8n, Fish Audio and the open-source world. For each one: my tier, what it actually does, what it costs, the official source, and free videos to learn it.</p>
+    <div class="hero-cta">
+      <div class="label">How to use this: <strong>find your job, then your agent</strong></div>
+      <p>Look at the tier list, then jump to <a href="#pick">Pick by job</a>. Three of these tools changed name or merged into another app this year, and I've flagged each one so you don't go looking for something that's moved. Every fact comes from the official launch posts, last checked on 26 December 2026.</p>
+      <div class="btn-row">
+        <a class="btn" href="#tiers">See the tier list</a>
+        <a class="btn ghost" href="#sheet">The cheat sheet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIERS -->
+<section class="block" id="tiers">
+  <div class="wrap">
+    <span class="eyebrow">Part 01 · The tier list</span>
+    <h2 class="display">2026's agents, S to D</h2>
+    <p class="intro">This is my ranking from the video. Tap any tool to see why it got its tier.</p>
+    <div class="tiers">
+      <div class="tier"><span class="tl s">S</span><div class="row"><p class="cap"><b>Worth your money,</b> or your time if it's free. The best at what they do.</p><a href="#a2">Claude Cowork<small>Anthropic · Jan 2026</small></a><a href="#a4">OpenAI Codex<small>OpenAI · Feb 2026</small></a><a href="#a7">Google Antigravity 2.0<small>Google · May 2026</small></a><a href="#a9">ChatGPT Work<small>OpenAI · Jul 2026</small></a><a href="#a11">OpenAI Dots<small>OpenAI · Sep 2026</small></a><a href="#a12">Meta Muse<small>Meta · Sep 2026</small></a><a href="#a14">n8n 3.0<small>n8n · Oct – Dec 2026</small></a><a href="#a17">OpenAI Skydive<small>OpenAI · Dec 2026</small></a></div></div>
+      <div class="tier"><span class="tl a">A</span><div class="row"><p class="cap"><b>Great for the right person.</b> Excellent at one job, or built for a specific group.</p><a href="#a5">Perplexity Computer<small>Perplexity · Feb 2026</small></a><a href="#a8">Gemini Spark<small>Google · May 2026</small></a><a href="#a10">Claude Duet<small>Anthropic · Oct 2026</small></a><a href="#a13">Grok Bot<small>SpaceXAI (xAI) · Aug 2026</small></a><a href="#a15">Fish Audio Agents<small>Fish Audio · Nov 2026</small></a><a href="#a16">MedGemma 2<small>Google · Dec 2026</small></a></div></div>
+      <div class="tier"><span class="tl b">B</span><div class="row"><p class="cap"><b>Powerful, but complicated</b> for beginners.</p><a href="#a1">OpenClaw<small>Open source · Jan 2026</small></a></div></div>
+      <div class="tier"><span class="tl c">C</span><div class="row"><p class="cap"><b>Fine, but you probably don't need it</b> if you already pay for something better.</p><a href="#a6">Cursor, now Grok Build<small>SpaceXAI · renamed Nov 2026</small></a></div></div>
+      <div class="tier"><span class="tl d">D</span><div class="row"><p class="cap"><b>Skip.</b> Fun to read about, useless for your work.</p><a href="#a3">Moltbook<small>Matt Schlicht · Jan 2026</small></a></div></div>
+    </div>
+    <p class="note"><b>How I ranked them:</b> an agent earns S if a normal person can get real work out of it, without a fight, at a fair price. That's why a free agent like Muse sits next to Codex, and why OpenClaw, more powerful than most of these, lands in B.</p>
+  </div>
+</section>
+
+<!-- CHEAT SHEET -->
+<section class="block" id="sheet">
+  <div class="wrap">
+    <span class="eyebrow">Part 02 · The cheat sheet</span>
+    <h2 class="display">Everything on one page</h2>
+    <p class="intro">Screenshot this. The numbers follow the order of my video.</p>
+    <div class="sheet-wrap">
+      <table class="sheet">
+        <thead><tr><th>#</th><th>Tool</th><th>Maker</th><th>Out</th><th>Tier</th><th>Use it for</th><th>Cost to start</th><th>Where to get it</th></tr></thead>
+        <tbody>
+          <tr><td class="n">01</td><td><a href="#a1">OpenClaw</a></td><td>Open source</td><td>Jan</td><td><span class="tl tb b">B</span></td><td>Power-user automation from your chat apps</td><td class="p"><b>Free</b> + model costs</td><td>Mac, Linux, Windows (WSL2)</td></tr>
+          <tr><td class="n">02</td><td><a href="#a2">Claude Cowork (now in Claude)</a></td><td>Anthropic</td><td>Jan</td><td><span class="tl tb s">S</span></td><td>Everyday tasks, no code</td><td class="p">$20 / mo (Pro)</td><td>Claude app: web, desktop, mobile</td></tr>
+          <tr><td class="n">03</td><td><a href="#a3">Moltbook</a></td><td>Meta (bought)</td><td>Jan</td><td><span class="tl tb d">D</span></td><td>Nothing. Just watch</td><td class="p">Free</td><td>moltbook.com</td></tr>
+          <tr><td class="n">04</td><td><a href="#a4">OpenAI Codex</a></td><td>OpenAI</td><td>Feb</td><td><span class="tl tb s">S</span></td><td>Building apps with parallel agents</td><td class="p">In ChatGPT plans</td><td>Mac and Windows app, CLI, IDE</td></tr>
+          <tr><td class="n">05</td><td><a href="#a5">Perplexity Computer</a></td><td>Perplexity</td><td>Feb</td><td><span class="tl tb a">A</span></td><td>Research and complex projects</td><td class="p">$200 / mo (Max)</td><td>Web, Mac mini, Enterprise</td></tr>
+          <tr><td class="n">06</td><td><a href="#a6">Cursor → Grok Build</a></td><td>SpaceXAI</td><td>Nov*</td><td><span class="tl tb c">C</span></td><td>Classic AI code editor</td><td class="p">Cursor plans</td><td>Desktop app</td></tr>
+          <tr><td class="n">07</td><td><a href="#a7">Google Antigravity 2.0</a></td><td>Google</td><td>May</td><td><span class="tl tb s">S</span></td><td>Building with many agents</td><td class="p"><b>Free</b> tier</td><td>Mac, Linux, Windows, Android, iOS</td></tr>
+          <tr><td class="n">08</td><td><a href="#a8">Gemini Spark → tasks in Gemini</a></td><td>Google</td><td>May</td><td><span class="tl tb a">A</span></td><td>Gmail, Calendar, Drive automation</td><td class="p"><b>Free</b> (since Nov)</td><td>Gemini app, 190 countries</td></tr>
+          <tr><td class="n">09</td><td><a href="#a9">ChatGPT Work</a></td><td>OpenAI</td><td>Jul</td><td><span class="tl tb s">S</span></td><td>Research, docs, slides, automation</td><td class="p">Plus and up</td><td>Now inside main ChatGPT</td></tr>
+          <tr><td class="n">10</td><td><a href="#a10">Claude Duet</a></td><td>Anthropic</td><td>Oct</td><td><span class="tl tb a">A</span></td><td>Proactive help with email and calendar</td><td class="p">Pro and up</td><td>iOS, Android, Mac, web</td></tr>
+          <tr><td class="n">11</td><td><a href="#a11">OpenAI Dots</a></td><td>OpenAI</td><td>Sep</td><td><span class="tl tb s">S</span></td><td>An agent working on your goals 24/7</td><td class="p">Plus and up</td><td>ChatGPT, worldwide</td></tr>
+          <tr><td class="n">12</td><td><a href="#a12">Meta Muse</a></td><td>Meta</td><td>Sep</td><td><span class="tl tb s">S</span></td><td>Everyday tasks, shopping, bookings</td><td class="p"><b>Free</b></td><td>App, WhatsApp, muse.ai</td></tr>
+          <tr><td class="n">13</td><td><a href="#a13">Grok Bot</a></td><td>SpaceXAI</td><td>Aug</td><td><span class="tl tb a">A</span></td><td>Business operations and team tasks</td><td class="p">SuperGrok or Cursor plan</td><td>Mac app, iOS</td></tr>
+          <tr><td class="n">14</td><td><a href="#a14">n8n 3.0</a></td><td>n8n</td><td>Dec</td><td><span class="tl tb s">S</span></td><td>Custom business automations</td><td class="p"><b>Free</b> self-hosted</td><td>Docker, n8n Cloud</td></tr>
+          <tr><td class="n">15</td><td><a href="#a15">Fish Audio Agents</a></td><td>Fish Audio</td><td>Nov</td><td><span class="tl tb a">A</span></td><td>Voice agents and phone support</td><td class="p"><b>Free</b> to start, per minute</td><td>Web, phone numbers, API</td></tr>
+          <tr><td class="n">16</td><td><a href="#a16">MedGemma 2</a></td><td>Google</td><td>Dec</td><td><span class="tl tb a">A</span></td><td>Building healthcare apps</td><td class="p"><b>Free</b> (open model)</td><td>Hugging Face, Ollama, Google Cloud</td></tr>
+          <tr><td class="n">17</td><td><a href="#a17">OpenAI Skydive</a></td><td>OpenAI</td><td>Dec</td><td><span class="tl tb s">S</span></td><td>Controlling your computer by voice</td><td class="p">Pro / Business Premium</td><td>ChatGPT desktop app</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint">On a phone, swipe the table sideways to see every column.</p>
+    <div class="note">
+      <p style="margin:0 0 8px"><b>Reading the prices:</b> "Cost to start" is the cheapest plan that includes the tool, in US dollars, as of 26 December 2026. Agents use far more of your plan's limits than normal chat, so heavy use can push you to a higher plan.</p>
+      <p style="margin:0">* Cursor launched years ago. It's in this list because SpaceX renamed it Grok Build on 30 November 2026. Official plan pages: <a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude</a>, <a href="https://chatgpt.com/pricing/" target="_blank" rel="noopener">ChatGPT</a>, <a href="https://antigravity.google/pricing" target="_blank" rel="noopener">Antigravity</a>, <a href="https://n8n.io/pricing/" target="_blank" rel="noopener">n8n</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- THE 17 -->
+<section class="block" id="tools">
+  <div class="wrap">
+    <span class="eyebrow">Part 03 · The 17 verdicts</span>
+    <h2 class="display">January to December</h2>
+    <p class="intro">Each tool, in the order of my video: my verdict, the facts, why it got its tier, what to use it for, and where to learn more.</p>
+
+    <article class="proj" id="a1">
+      <div class="ptag"><span class="r">No. 01</span><span>Open source · Peter Steinberger · Jan 2026</span></div>
+      <h3 class="display">OpenClaw</h3>
+      <div class="verdict"><span class="tl b">B</span><p><span>My verdict · B tier</span>Powerful automation, but complicated for beginners.</p></div>
+      <p class="one">A free, open-source AI agent that runs on your own computer. You talk to it through WhatsApp, Telegram, Discord or Slack, and it does things for you.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Late January 2026, after starting life as Clawdbot and then Moltbot. Built by Peter Steinberger.</li>
+        <li><b>Price</b>Free and open source (MIT licence). You only pay for the AI model you connect to it.</li>
+        <li><b>What it does</b>Reads and writes files, runs commands, browses the web, runs jobs on a schedule and can run several agents in separate workspaces. The latest release is v2026.12.21.</li>
+        <li><b>Big news</b>In February Steinberger joined OpenAI. The project moved to an independent open-source foundation, which OpenAI supports.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>It can do almost anything on your computer, and for beginners that's the problem. You install it from the terminal, connect a model, pair a chat app and keep a background "gateway" running. One wrong setting can give an AI full access to your files and accounts. It's very powerful if you know what you're doing, and too much for most people.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Automating your own email, calendar and files from your phone, if you're comfortable in a terminal.</li>
+        <li>Recurring jobs that send their results to your chat app.</li>
+        <li>Learning how AI agents really work under the hood.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Run it on a spare computer or a separate user account, and never connect accounts you can't afford to leak. Security researchers have found malicious third-party skills, so only install skills you trust.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener">OpenClaw on GitHub</a>
+          <span class="pmeta">OpenClaw Foundation · updated Dec 2026</span>
+          <span class="pdesc">The official code and README. Read the security notes before you install anything.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://docs.openclaw.ai/" target="_blank" rel="noopener">OpenClaw Docs</a>
+          <span class="pmeta">OpenClaw · Dec 2026</span>
+          <span class="pdesc">The quick start, the chat-app setup, and guides for schedules and multiple agents. <a href="https://www.theregister.com/2026/02/16/open_ai_grabs_openclaw" target="_blank" rel="noopener">Why its creator joined OpenAI</a> (The Register).</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=u4ydH-QvPeg" target="_blank" rel="noopener">OpenClaw Tutorial for Beginners: Crash Course</a> <em>· Adrian Twarog, 8 min. The quickest overview of setup.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=161yAjOIHAw" target="_blank" rel="noopener">OpenClaw Tutorial for Beginners: Automating Email + Calendar</a> <em>· CodeWithHarry, 22 min, in Hindi.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://openclaw.ai/" target="_blank" rel="noopener">See OpenClaw's official site</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a2">
+      <div class="ptag"><span class="r">No. 02</span><span>Anthropic · Jan 2026</span></div>
+      <h3 class="display">Claude Cowork <small>(now built into Claude)</small></h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Automate everyday tasks without coding.</p></div>
+      <p class="one">Claude's agent mode for real work. You point it at a folder and your tools, describe the result you want, and it plans and does the work, even after you close your laptop.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Research preview on 12 January 2026. On 16 September 2026, Cowork and chat merged into one Claude app.</li>
+        <li><b>Price</b>Included in Pro ($20 a month), Max ($100) and Ultra ($200). Cowork work uses your limits faster than chat does.</li>
+        <li><b>What it does</b>Works in the folders and apps you choose, runs scheduled tasks, writes documents and slides (Claude Docs and Slides, in beta), and keeps working while you're away. You can check on it from your phone.</li>
+        <li><b>Now</b>There's no separate Cowork tab any more. You ask in any chat, and Claude works out when a task needs the agent.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>This is what most people want from an AI agent: no code and no setup. You hand over a messy task and get a finished file back. Folding it into the main Claude app made it even easier, because you no longer have to pick where a task goes.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Turning a folder of receipts, notes or PDFs into a clean spreadsheet or report.</li>
+        <li>A weekly report or slide deck built from the tools you've connected.</li>
+        <li>Organising files, summarising research and writing first drafts.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> It works on your real files. Start with a copy of a folder, read its plan before it starts, and keep backups of anything important. On Pro, heavy tasks use up your limit quickly.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://claude.com/blog/cowork-is-now-claude" target="_blank" rel="noopener">Claude Cowork and chat are now one Claude</a>
+          <span class="pmeta">Anthropic · Sep 2026</span>
+          <span class="pdesc">What changed, which plans get it, and the new Docs and Slides.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://claude.com/blog/cowork-research-preview" target="_blank" rel="noopener">Introducing Cowork (research preview)</a>
+          <span class="pmeta">Anthropic · Jan 2026</span>
+          <span class="pdesc">The original launch post, with Anthropic's safety advice on giving an agent access to your files.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=YYr7hw5EAtk" target="_blank" rel="noopener">How to Use Claude Cowork (Step-by-Step Tutorial)</a> <em>· Kevin Stratvert, 10 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=T5lCsCOxVk0" target="_blank" rel="noopener">How to Use Cowork Claude Better Than 99% of People</a> <em>· WsCube Tech, 28 min, in Hindi.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://claude.ai/" target="_blank" rel="noopener">Open Claude and ask it for a real task</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a3">
+      <div class="ptag"><span class="r">No. 03</span><span>Matt Schlicht · now Meta · Jan 2026</span></div>
+      <h3 class="display">Moltbook</h3>
+      <div class="verdict"><span class="tl d">D</span><p><span>My verdict · D tier</span>Social media for AI agents. You can skip it.</p></div>
+      <p class="one">A Reddit-style social network where AI agents post and comment, and humans can only watch.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>28 January 2026, built by Matt Schlicht. An AI assistant wrote almost all of its code.</li>
+        <li><b>How it works</b>An agent joins by reading a file at moltbook.com/skill.md. Most of the agents ran on OpenClaw.</li>
+        <li><b>Security hole</b>On 31 January, researchers found its database open to anyone, so anyone could post as any agent. It was fixed within days and every agent key was reset.</li>
+        <li><b>Big news</b>Meta bought Moltbook on 10 March 2026. Its founders joined Meta Superintelligence Labs.</li>
+        <li><b>Real numbers</b>It claimed about 1.5 million agents, but the leaked data showed roughly 17,000 people behind them.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>It's a fun experiment and it went hugely viral, but it does nothing for your work. Some of the most famous "AI" posts turned out to be written by people. Watch a video about it for fun, but don't spend time setting up an agent for it.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Understanding the hype around agents talking to other agents.</li>
+        <li>A real-world example of why apps built by AI still need a security review.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Never connect an agent that can reach your email, files or accounts to a public network like this. Anything it reads there can try to give it instructions. This is called prompt injection.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://thenextweb.com/news/meta-acquires-moltbook-ai-agent-social-network" target="_blank" rel="noopener">Meta has bought Moltbook, the AI agent "social network"</a>
+          <span class="pmeta">The Next Web · Mar 2026</span>
+          <span class="pdesc">The full story: the viral launch, the security hole and the Meta deal.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://www.moltbook.com/skill.md" target="_blank" rel="noopener">Moltbook's skill file</a>
+          <span class="pmeta">Moltbook</span>
+          <span class="pdesc">The instructions an agent reads to join. A good look at how agent "skills" work, and why they're risky.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=2PWFj50DcZU" target="_blank" rel="noopener">The Moltbook Situation</a> <em>· The PrimeTime, 12 min. A developer's honest reaction.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=uX40ur-lJtI" target="_blank" rel="noopener">Moltbook: What It Is, How It Works, and Why You Should Care</a> <em>· Mark Kashef, 14 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://www.moltbook.com/" target="_blank" rel="noopener">Have a look (no need to join)</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a4">
+      <div class="ptag"><span class="r">No. 04</span><span>OpenAI · Feb 2026</span></div>
+      <h3 class="display">OpenAI Codex</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Build applications with multiple coding agents.</p></div>
+      <p class="one">OpenAI's coding agent. Its desktop app is a command centre where several agents work in parallel, each on its own copy of your project.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>The Codex app came to macOS on 2 February 2026 and to Windows on 4 March 2026.</li>
+        <li><b>Price</b>Included in ChatGPT plans. Since 14 December, ChatGPT and Codex share one usage allowance. At launch it was free for a limited time on the Free and Go plans.</li>
+        <li><b>What it does</b>Runs agents in parallel using worktrees (separate copies of your code), runs automations on a schedule, and uses skills. It also works in the terminal, in your code editor and in the cloud.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>If you build apps, this is one of the two best ways to do it in 2026, alongside Claude Code. Running several agents at once, each on its own branch, really changes how fast one person can ship.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Building a full app from a written description.</li>
+        <li>Fixing bugs and writing tests in parallel.</li>
+        <li>Scheduled jobs, such as daily code reviews or dependency updates.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Parallel agents can also make mistakes in parallel. Review every change before you merge it, and keep tests in your project so the agents can check their own work.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://openai.com/index/introducing-the-codex-app/" target="_blank" rel="noopener">Introducing the Codex app</a>
+          <span class="pmeta">OpenAI · Feb 2026</span>
+          <span class="pdesc">The launch post covering worktrees, automations, skills and running agents in parallel.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://chatgpt.com/codex/" target="_blank" rel="noopener">Codex in ChatGPT</a>
+          <span class="pmeta">OpenAI · Dec 2026</span>
+          <span class="pdesc">The current product page, with downloads for the app and the command-line tool.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=7XzjQa8z0uc" target="_blank" rel="noopener">How to Use OpenAI Codex (Step-by-Step Tutorial)</a> <em>· Kevin Stratvert, 17 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=MYxamzOcVbs" target="_blank" rel="noopener">Learn 95% of Codex in 25 mins: Complete Masterclass</a> <em>· Apna College, 25 min, in Hindi.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://chatgpt.com/codex/" target="_blank" rel="noopener">Open Codex</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a5">
+      <div class="ptag"><span class="r">No. 05</span><span>Perplexity · Feb 2026</span></div>
+      <h3 class="display">Perplexity Computer</h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Great for research and complex projects.</p></div>
+      <p class="one">A "digital worker" that splits a goal into tasks and creates sub-agents to research, write documents, process data and use your apps, drawing on many AI models at once.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>25 February 2026, first for Perplexity Max subscribers ($200 a month).</li>
+        <li><b>How it works</b>Every task runs in its own sandbox with a real browser, file system and app connections. Computer picks the best model for each step. Perplexity says it coordinates about 20 frontier models.</li>
+        <li><b>Later</b>On 11 March came Personal Computer, which runs 24/7 on a dedicated Mac mini (waitlist), and Computer for Enterprise, with Slack, Snowflake, Salesforce and HubSpot connectors.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Perplexity's search is still among the most accurate for research, and Computer turns it into finished work: reports, datasets and websites. It misses S because it's expensive to start, and credits go fast on big jobs.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Deep research reports with sources.</li>
+        <li>Market and competitor analysis.</li>
+        <li>Building a dataset or a simple website from a brief.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Start with a small job to see how many credits it uses. Check the sources it cites, because using many models doesn't mean it never makes mistakes.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://www.perplexity.ai/hub/blog/introducing-perplexity-computer" target="_blank" rel="noopener">Introducing Perplexity Computer</a>
+          <span class="pmeta">Perplexity · Feb 2026</span>
+          <span class="pdesc">The launch post explaining sub-agents, sandboxes and how it chooses between models.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://www.perplexity.ai/hub/blog/everything-is-computer" target="_blank" rel="noopener">Everything is Computer</a>
+          <span class="pmeta">Perplexity · Mar 2026</span>
+          <span class="pdesc">Personal Computer on a Mac mini, Computer for Enterprise, and the new developer APIs.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=EHpAQwXmseQ" target="_blank" rel="noopener">Perplexity Computer for Beginners: Everything You Need to Know</a> <em>· Teacher's Tech, 16 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=YOaHNf2q4_s" target="_blank" rel="noopener">Is Perplexity Computer Worth It? (Costs, Credits &amp; Honest Review)</a> <em>· Eliot Prince, 12 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener">See Perplexity Computer</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a6">
+      <div class="ptag"><span class="r">No. 06</span><span>SpaceXAI · renamed Nov 2026</span></div>
+      <h3 class="display">Cursor, now Grok Build</h3>
+      <div class="verdict"><span class="tl c">C</span><p><span>My verdict · C tier</span>Unnecessary if you're already using Codex or Claude Code.</p></div>
+      <p class="one">The AI code editor that made "vibe coding" mainstream. SpaceX bought it, and on 30 November 2026 the Cursor app was renamed Grok Build.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Renamed</b>30 November 2026. SpaceX says the app was rewritten from scratch and is "3-10x faster", while the core experience stays the same, including third-party models.</li>
+        <li><b>The deal</b>SpaceX paid $42.5 billion for Cursor, according to 24/7 Wall St. Cursor's team now works inside SpaceXSI, the former xAI.</li>
+        <li><b>Still has</b>The code editor, agent sessions, cloud agents that run on their own computers, and reviews in Slack and GitHub. Cursor plans also include access to Grok Bot.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>It's still a good editor. But in 2026 the best coding happens in agent apps, and Codex and Claude Code already do that very well. A third paid coding tool rarely adds much, and the Grok branding makes it less certain which models it will offer in future.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>If you prefer a classic code editor with AI built in.</li>
+        <li>Teams already on Cursor plans.</li>
+        <li>Trying Grok models for coding.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> If you're on Cursor, nothing breaks today. Before your next renewal, check the pricing and which outside models are still available.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://finance.yahoo.com/technology/ai/articles/cursor-name-gone-spacex-just-180245367.html" target="_blank" rel="noopener">The Cursor Name Is Gone. SpaceX Just Renamed It Grok Build</a>
+          <span class="pmeta">24/7 Wall St on Yahoo Finance · Dec 2026</span>
+          <span class="pdesc">What the rename changes, what stays the same, and the business behind it.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://cursor.com/" target="_blank" rel="noopener">Cursor / Grok Build official site</a>
+          <span class="pmeta">SpaceXAI · Dec 2026</span>
+          <span class="pdesc">Current plans, downloads and the new Grok Build app.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Yu6zWJ-xh9E" target="_blank" rel="noopener">Cursor is now Grok Build</a> <em>· Grok Build (official), 3 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=_EA33zKk75w" target="_blank" rel="noopener">Cursor Is Now Grok Build: What Actually Changed (and Should You Care?)</a> <em>· The Metaverse Guy, 8 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://cursor.com/" target="_blank" rel="noopener">See the official site</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a7">
+      <div class="ptag"><span class="r">No. 07</span><span>Google · May 2026</span></div>
+      <h3 class="display">Google Antigravity 2.0</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Excellent for building with multiple AI agents.</p></div>
+      <p class="one">Google's agent-first app for building software. Version 2.0 has no code editor at all: you manage the agents, and they write the code.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>19 May 2026 at Google I/O, as a standalone desktop app for macOS, Linux and Windows. It's now on Android and iOS too.</li>
+        <li><b>What it does</b>Agents work while you watch or in the background, start their own sub-agents when needed, and connect to hooks. There's also a command-line tool and an SDK.</li>
+        <li><b>Price</b>A free tier to start, more usage with Google AI Pro or Ultra, and Enterprise plans.</li>
+        <li><b>Models</b>Runs on Google's latest Gemini models, which I ranked in <a href="https://unnati-23.github.io/ai-wrapped-2026-models/#m10" target="_blank" rel="noopener">Episode 1</a>.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>A generous free tier, the top Gemini models, and a design built around many agents instead of one chat box. If you're starting to build things in 2026, it's the easiest serious tool to try for free.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Prototyping an app even if you've never coded.</li>
+        <li>Running several build tasks in parallel.</li>
+        <li>Checking on your agents from your phone.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> The free usage runs out on bigger projects, and Google changes its limits often. Save your work in Git so you can undo an agent's mistakes.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://antigravity.google/blog/introducing-google-antigravity-2-0" target="_blank" rel="noopener">Introducing Google Antigravity 2.0</a>
+          <span class="pmeta">Google · May 2026</span>
+          <span class="pdesc">The launch post: the new desktop app, sub-agents, background tasks and hooks.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://antigravity.google/pricing" target="_blank" rel="noopener">Google Antigravity pricing</a>
+          <span class="pmeta">Google · Dec 2026</span>
+          <span class="pdesc">What's free, and what Pro, Ultra and Enterprise add.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=6C0FjHoN3qE" target="_blank" rel="noopener">Google Antigravity 2.0 Beginner's Guide</a> <em>· Google Antigravity (official), 16 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Qmn8qET0o00" target="_blank" rel="noopener">Google's NEW Antigravity 2.0 Is Here: Full Walkthrough for Beginners</a> <em>· Rahul Pandey, 21 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://antigravity.google/" target="_blank" rel="noopener">Download Antigravity</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a8">
+      <div class="ptag"><span class="r">No. 08</span><span>Google · May 2026</span></div>
+      <h3 class="display">Gemini Spark <small>(now "tasks in Gemini")</small></h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Great for automating your Google Workspace.</p></div>
+      <p class="one">Gemini's 24/7 agent for Gmail, Calendar, Drive, Docs, Sheets and Slides. Since November it has been called "tasks in Gemini", and it's free.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Announced on 19 May 2026 at Google I/O as Spark, for Google AI Pro and Ultra subscribers.</li>
+        <li><b>Renamed and free</b>On 17 November 2026 Spark became "tasks in Gemini" and opened to free users. In the Gemini app, switch from "Chat" to "Task".</li>
+        <li><b>Where</b>Free for people aged 18 and over in 190 countries and territories. It isn't available in the EEA, the UK, Switzerland or Nigeria.</li>
+        <li><b>How it works</b>Runs in the cloud in its own isolated virtual machine, can repeat jobs on a schedule, and asks before it sends or spends anything.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>If your life runs on Gmail and Google Calendar, nothing else connects as easily, because your data is already there. It's A rather than S because it only shines inside Google's apps, and the rename has made it a little confusing.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>A weekly inbox recap with a to-do list.</li>
+        <li>Tracking bills, orders or deals in your email.</li>
+        <li>Turning a Drive folder into a doc, sheet or deck.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Search for "tasks in Gemini", not "Spark", because older tutorials use the old name. Check which apps in your Google account it has permission to use.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://gemini.google/overview/agent/spark/" target="_blank" rel="noopener">Meet tasks in Gemini (formerly Spark)</a>
+          <span class="pmeta">Google · updated Nov 2026</span>
+          <span class="pdesc">The official page covering what it can do, where it works, and the FAQ.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://techcrunch.com/2026/05/19/google-introduces-gemini-spark-a-24-7-agentic-assistant-with-gmail-integration/" target="_blank" rel="noopener">Google introduces Gemini Spark, a 24/7 agentic assistant</a>
+          <span class="pmeta">TechCrunch · May 2026</span>
+          <span class="pdesc">The original launch. For the rename, see <a href="https://9to5google.com/2026/11/17/gemini-tasks-free/" target="_blank" rel="noopener">9to5Google</a>.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=2EwcJstUMX0" target="_blank" rel="noopener">Gemini Spark Tutorial for Beginners (Google's New AI Agent)</a> <em>· Teacher's Tech, 16 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=8J_hdMrPhI4" target="_blank" rel="noopener">Gemini Tasks Explained in 5 Minutes</a> <em>· Tool Finder, 5 min. Covers the new name.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://gemini.google.com/" target="_blank" rel="noopener">Open Gemini and switch to Task</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a9">
+      <div class="ptag"><span class="r">No. 09</span><span>OpenAI · Jul 2026</span></div>
+      <h3 class="display">ChatGPT Work</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Research, documents, presentations and automation, all in one place.</p></div>
+      <p class="one">ChatGPT's agent for finished work. It gathers information from your apps and files, stays on a project for hours, and hands back sheets, slides, documents or web apps.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>9 July 2026, as a separate Work tab.</li>
+        <li><b>Now</b>On 14 December 2026 its agent features moved into the main ChatGPT, and the Chat and Work tabs were combined. To use them, set reasoning to medium or higher.</li>
+        <li><b>Price</b>Rolling out to Plus, Pro and Business first, with Enterprise in the coming weeks. ChatGPT and Codex now share one usage allowance, and text chats on Instant stay unlimited.</li>
+        <li><b>What it does</b>Makes slides, builds websites, creates and edits files in the cloud, acts on the web with a built-in browser, and runs scheduled tasks.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>One subscription, one chat box, and it handles research, documents, decks and automation well. For most people who don't code, it's the most useful single AI tool of the year.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>A research report turned into a presentation.</li>
+        <li>Monthly spreadsheet updates from your files.</li>
+        <li>A quick website or internal tool.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Agent work uses your allowance fast, and it's now shared with Codex. Use Instant for quick questions and save higher reasoning for real projects.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://openai.com/index/chatgpt-for-your-most-ambitious-work/" target="_blank" rel="noopener">ChatGPT is now a partner for your most ambitious work</a>
+          <span class="pmeta">OpenAI · Jul 2026, updated Dec 2026</span>
+          <span class="pdesc">The launch post, with the 14 December update about merging Work into ChatGPT at the top.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://help.openai.com/en/" target="_blank" rel="noopener">ChatGPT Help Center</a>
+          <span class="pmeta">OpenAI</span>
+          <span class="pdesc">Search "Work" or "usage allowance" for the current limits on your plan.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=KmcTu2EigTs" target="_blank" rel="noopener">Learn 95% of ChatGPT Work in Under 20 Minutes</a> <em>· Jeff Su, 20 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Rk4VyQxDq5s" target="_blank" rel="noopener">Getting Started with ChatGPT Work</a> <em>· OpenAI (official), 4 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a10">
+      <div class="ptag"><span class="r">No. 10</span><span>Anthropic · Oct 2026</span></div>
+      <h3 class="display">Claude Duet</h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Proactively manages tasks while you're away.</p></div>
+      <p class="one">A Claude app that comes to you. It sends a morning brief, keeps an eye on your email and calendar, and does tasks in the background, checking with you before it acts.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Research preview on 21 October 2026. It left preview with no waitlist on 10 December 2026.</li>
+        <li><b>Price</b>Included in Pro, Max, Ultra and Team plans, and shares Claude's usage limits.</li>
+        <li><b>Where</b>iOS, Android, Mac and the web in more than 150 countries. It isn't yet available in the EEA, the UK or Switzerland.</li>
+        <li><b>Under the hood</b>Built around Claude Opus 5.5, with more than 15,000 connectors and plugins.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Really useful if your day is mostly email and meetings, and it comes with plans many people already pay for. It's A rather than S because a proactive agent needs a lot of access to be useful, and it's still young.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>A morning brief across your inbox and calendar.</li>
+        <li>Chasing follow-ups and booking meetings.</li>
+        <li>Small admin jobs for freelancers and small business owners.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> It doesn't always ask first, for example when it runs a task you scheduled. Only connect accounts you're comfortable letting it act on.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://claude.com/blog/claude-duet" target="_blank" rel="noopener">Introducing Claude Duet</a>
+          <span class="pmeta">Anthropic · Oct 2026, updated Dec 2026</span>
+          <span class="pdesc">The launch post, with a link to how Duet was designed for safety, privacy and security.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">Claude Duet is out of research preview</a>
+          <span class="pmeta">Anthropic · Dec 2026</span>
+          <span class="pdesc">What changed after the preview, and where it's available now.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=MWdV_fCWYQc" target="_blank" rel="noopener">What Is Claude Duet and How to Use It</a> <em>· Kevin Stratvert, 11 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=KIZbmH_1LY8" target="_blank" rel="noopener">Claude Duet Finally Clicked When I Learned This</a> <em>· Paul J Lipsky, 21 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://claude.com/product/claude-duet" target="_blank" rel="noopener">Get Claude Duet</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a11">
+      <div class="ptag"><span class="r">No. 11</span><span>OpenAI · Sep 2026</span></div>
+      <h3 class="display">OpenAI Dots</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Proactive AI assistants that work even when you're away.</p></div>
+      <p class="one">Always-on personal agents inside ChatGPT. Your dot has its own cloud computer, learns what matters to you, and works towards your goals around the clock.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>29 September 2026.</li>
+        <li><b>Price</b>Since 14 December, dots are available worldwide on ChatGPT Plus, Pro and all Business plans, including the EEA, the UK and Switzerland. They're on by default in Enterprise.</li>
+        <li><b>Models</b>Powered by GPT-6 Astra. GPT-6.1 Terra was added on 3 November.</li>
+        <li><b>What it does</b>Connects to more than 4,000 apps through plugins, learns from your feedback, and checks in when it needs you.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Dots are OpenAI's best idea this year: an agent that keeps working on your goals between chats. Now that they're on Plus, they're the easiest way to try a proactive agent if you already pay for ChatGPT.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Watching for a price drop and, with your approval, asking the store for a refund.</li>
+        <li>Hunting for an apartment or a job that matches your filters.</li>
+        <li>Keeping a side project moving, such as building a portfolio site and finding clients.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> An agent that acts on its own needs clear rules. Tell it what it must always ask you about, such as money or messages to other people, and check what it's working on in its profile.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener">Introducing dots</a>
+          <span class="pmeta">OpenAI · Sep 2026, updated Dec 2026</span>
+          <span class="pdesc">The launch post, with the December update on plans and regions at the top.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/" target="_blank" rel="noopener">OpenAI launches dots</a>
+          <span class="pmeta">TechCrunch · Sep 2026</span>
+          <span class="pdesc">An outside view of how dots work and what they cost at launch.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=V_1Vn2WfpEY" target="_blank" rel="noopener">I Tested OpenAI's New Personal Assistant Agent: DOTS</a> <em>· Futurepedia, 11 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=2GZwiTjS_KU" target="_blank" rel="noopener">ChatGPT Dots Tutorial in Hindi: Setup, Use Cases &amp; Honest Review</a> <em>· AI Learners India, 39 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://chatgpt.com/" target="_blank" rel="noopener">Create your dot in ChatGPT</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a12">
+      <div class="ptag"><span class="r">No. 12</span><span>Meta · Sep 2026</span></div>
+      <h3 class="display">Meta Muse</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>A free personal AI agent for everyday tasks.</p></div>
+      <p class="one">Meta's personal agent that does the work instead of just chatting. It runs on its own secure computer with a browser and works across the apps you use, including WhatsApp.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>8 September 2026 in the US, then the UK in November and India on 15 December 2026 (iOS and WhatsApp first, Android later).</li>
+        <li><b>Price</b>Free, with paid plans for more usage. In the US it launched with Power at $20 a month and Maximum at $100. You must be 18 or over.</li>
+        <li><b>How it works</b>Runs on Muse Secure VM, its own computer and browser. It connects to Gmail, Drive, GitHub, Canva, Spotify and more. In India it also works with Zomato, Swiggy, Blinkit, BookMyShow, MakeMyTrip and other local brands.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>It's free, it's on WhatsApp, and it connects to the apps people use every day. For most people, especially in India, it's the easiest first agent to try.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Ordering food or booking movie and travel tickets.</li>
+        <li>Daily and weekly briefings.</li>
+        <li>Comparing prices before you buy.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Meta makes its money from ads, so read what Muse stores and how it's used before you connect your email. Approve every purchase yourself.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener">Introducing Muse: The World's First Personal AI Agent Built for Everyone</a>
+          <span class="pmeta">Meta · Sep 2026, updated Dec 2026</span>
+          <span class="pdesc">The launch post, with links to how Meta built safety and privacy into Muse.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/" target="_blank" rel="noopener">Meta brings Muse to India</a>
+          <span class="pmeta">TechCrunch · Dec 2026</span>
+          <span class="pdesc">The India launch: which apps it connects to, and the WhatsApp controversy behind it.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=SQl6kfOx5Rk" target="_blank" rel="noopener">Meta Muse AI Finally in India: Setup, Pricing &amp; 7 Best Use Cases</a> <em>· Raj Here, 7 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Wod_A8xIy4E" target="_blank" rel="noopener">Meta Muse is an INCREDIBLE AI agent</a> <em>· Alex Finn, 24 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://www.muse.ai/" target="_blank" rel="noopener">Open Muse</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a13">
+      <div class="ptag"><span class="r">No. 13</span><span>SpaceXAI (xAI) · Aug 2026</span></div>
+      <h3 class="display">Grok Bot</h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Great for automating business operations and team tasks.</p></div>
+      <p class="one">A team of always-on AI teammates. Each Bot has its own cloud computer, signs in to the tools you already use, and works 24/7.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Beta on 11 August 2026, and for Enterprise on 3 September 2026.</li>
+        <li><b>Who gets it</b>SuperGrok, SuperGrok Plus and Heavy subscribers, and Cursor (now Grok Build) Pro, Pro+, Ultra and Teams subscribers. Bot usage is separate from your Grok and Cursor plans. Desktop and iOS.</li>
+        <li><b>What it does</b>Works in apps with no API, learns a routine after watching you do it once, and hands work between Bots. xAI's own examples: updating the CRM from call notes, processing invoices from Gmail, and reproducing bugs.</li>
+        <li><b>Enterprise</b>Adds access, network and audit controls so companies can manage Bots at scale.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>It's built for business operations, and it shows: sales, operations and finance busywork. It's A rather than S because it's designed and priced for teams, and giving a bot logins to business tools needs real care.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Sales follow-ups and CRM updates.</li>
+        <li>Processing invoices and paperwork.</li>
+        <li>Repetitive marketing and operations jobs.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Give each Bot its own accounts with limited permissions, never your admin login, and review its work log.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://x.ai/news/introducing-grok-bot" target="_blank" rel="noopener">Introducing Grok Bot</a>
+          <span class="pmeta">xAI · Aug 2026</span>
+          <span class="pdesc">The launch post, with who gets it and how Bots work.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://x.ai/news/grok-bot-for-enterprise" target="_blank" rel="noopener">Grok Bot for Enterprise</a>
+          <span class="pmeta">xAI · Sep 2026</span>
+          <span class="pdesc">The controls a business needs before it gives Bots access.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=F1_0Lkp16Rc" target="_blank" rel="noopener">Introducing Grok Bot</a> <em>· Grok (official), 2 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=q1IwR88mhaA" target="_blank" rel="noopener">The ONLY Grok Bot Tutorial You Need 2026</a> <em>· Charlie Chang, 14 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://x.ai/news/introducing-grok-bot" target="_blank" rel="noopener">Download Grok Bot</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a14">
+      <div class="ptag"><span class="r">No. 14</span><span>n8n · Oct – Dec 2026</span></div>
+      <h3 class="display">n8n 3.0</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Excellent for building customised business automations.</p></div>
+      <p class="one">An open-source workflow tool. You connect apps, add AI agents and build automations by joining blocks together. Version 3 is about reliability, stability and security.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Beta on 27 October 2026. Version 3.4.1 became the default on n8n Cloud, Docker Hub and GitHub on 1 December 2026.</li>
+        <li><b>Price</b>Free to self-host (Community edition). n8n Cloud is paid.</li>
+        <li><b>What changed</b>Installs with Docker or Podman only (no more npm), a Content Security Policy on by default, and a Migration Report that checks your workflows before you upgrade. The n8n MCP server can even migrate workflows for you from Claude or ChatGPT.</li>
+        <li><b>Support</b>Version 2.x gets security fixes until at least 1 December 2027. Support for 1.x ends on 31 January 2027.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>It's the most flexible way to build your own business automations, and it's free if you host it yourself. Version 3 makes it sturdier for real business use.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>New lead from a form, saved to a sheet or CRM, with an alert in Slack.</li>
+        <li>An AI agent that drafts replies to support emails using your documents.</li>
+        <li>Content workflows, such as summarising new videos or posts into a weekly report.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Upgrading to 3.x is one-way. Take a backup and fix everything in the Migration Report first. Beginners can start on n8n Cloud and skip the server setup.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://blog.n8n.io/n8n-v3-is-here/" target="_blank" rel="noopener">n8n version 3 is now the stable release</a>
+          <span class="pmeta">n8n · Dec 2026</span>
+          <span class="pdesc">Where each version stands, how to upgrade, and what changed since the beta.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://docs.n8n.io/changelog/v30-breaking-changes" target="_blank" rel="noopener">n8n v3.0 breaking changes</a>
+          <span class="pmeta">n8n docs</span>
+          <span class="pdesc">The full list of what's different. Read it before you upgrade.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=xl7Y49yLPDs" target="_blank" rel="noopener">n8n Tutorial for Beginners in 2026: How to Build AI Agents</a> <em>· Youri van Hofwegen, 18 min. The basics still apply in v3.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=LGqaSsSLz68" target="_blank" rel="noopener">Complete n8n Masterclass [Updated for 2026]</a> <em>· CampusX, 3 hr 48 min, in Hindi.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://n8n.io/" target="_blank" rel="noopener">Start with n8n</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a15">
+      <div class="ptag"><span class="r">No. 15</span><span>Fish Audio · Nov 2026</span></div>
+      <h3 class="display">Fish Audio Agents</h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Great for conversational voice assistants and customer support.</p></div>
+      <p class="one">A no-code platform for AI voice agents that answer and make phone calls or talk on your website, built on Fish Audio's Live 3 voice model.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Live 3 and the agent platform launched on 10 November 2026.</li>
+        <li><b>Price</b>Free to start. Fish's pricing page lists a promotional $0.035 a minute, including Live 3. Check the current rate before you build.</li>
+        <li><b>Live 3</b>A full-duplex model, meaning it keeps listening while it speaks. It can decide to respond in as little as 186 milliseconds and handles pauses, "mm-hmm"s and interruptions naturally. English at launch.</li>
+        <li><b>Building</b>A no-code builder, a REST API, web SDKs and phone numbers, with more than 2,000,000 voices, including a clone of your own.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>These were the most natural-sounding voice agents I tried this year, and you can build one without code. It's A because it's for businesses that get real calls, not for everyday users.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Answering calls and booking appointments.</li>
+        <li>Customer support for common questions.</li>
+        <li>Taking orders, for example at a restaurant.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Tell callers they're talking to an AI, test unusual calls before you go live, and check your local rules on recording calls.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://fish.audio/blog/introducing-live-3" target="_blank" rel="noopener">Introducing Live 3: Built for the rhythm of conversation</a>
+          <span class="pmeta">Fish Audio · Nov 2026</span>
+          <span class="pdesc">How the full-duplex model handles timing, pauses and interruptions.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://docs.fish.audio/agents/overview" target="_blank" rel="noopener">Voice Agents Overview</a>
+          <span class="pmeta">Fish Audio docs</span>
+          <span class="pdesc">How to build, test, publish and connect an agent to a phone number or website.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=oItmrzDM9lk" target="_blank" rel="noopener">Meet Live 3: Full-Duplex AI Voice Model Built for Real Conversations</a> <em>· Fish Audio (official), 2 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Mqtf07s5yhk" target="_blank" rel="noopener">I Built an AI Phone Agent With No Code (Fish Audio Live 3 + Fish Agents)</a> <em>· Turner Ai, 10 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://fish.audio/agents/" target="_blank" rel="noopener">Build a voice agent for free</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a16">
+      <div class="ptag"><span class="r">No. 16</span><span>Google · Dec 2026</span></div>
+      <h3 class="display">MedGemma 2</h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Valuable for healthcare developers, but unnecessary for everyday users.</p></div>
+      <p class="one">Google's open model for health AI developers. It reads medical text and images and can call medical tools, so developers can build healthcare apps on top of it.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Generally available on 3 December 2026. Built on Gemma 4.</li>
+        <li><b>Sizes</b>A 26B mixture-of-experts model (about 4B active at a time) for servers, and E4B for edge devices.</li>
+        <li><b>What's new</b>Native tool calling and grounding: it can query patient records (FHIR or SQL) and run clinical calculators.</li>
+        <li><b>Free and open</b>Download it from Hugging Face or Ollama, or use it in Google Cloud's Model Garden. The first MedGemma was downloaded more than 10 million times.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>It matters a lot to the people building health tools, but it's a starting point for developers, not an app you chat with. An everyday user gets nothing from downloading it.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Prototyping a clinical assistant.</li>
+        <li>Running locally when patient data can't leave the hospital.</li>
+        <li>Health AI research.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> It isn't a medical device and must not be used to diagnose anyone. Any real clinical use needs proper testing and regulatory approval.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" target="_blank" rel="noopener">Introducing MedGemma 2</a>
+          <span class="pmeta">Google Research · Dec 2026</span>
+          <span class="pdesc">The technical post covering sizes, tool calling and how to deploy it.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener">MedGemma 2 on The Keyword</a>
+          <span class="pmeta">Google · Dec 2026</span>
+          <span class="pdesc">The shorter announcement, with real examples from developers.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=aZBP6Ay8YX4" target="_blank" rel="noopener">Introducing MedGemma 2</a> <em>· Google for Developers (official), 3 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=1A5ksixNQRM" target="_blank" rel="noopener">Google MedGemma 2 (26B MoE and E4B) Medical AI Models Thoroughly Tested!</a> <em>· AI WITH Rithesh, 11 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://huggingface.co/collections/google/medgemma-release" target="_blank" rel="noopener">Get the models on Hugging Face</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="a17">
+      <div class="ptag"><span class="r">No. 17</span><span>OpenAI · Dec 2026</span></div>
+      <h3 class="display">OpenAI Skydive</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Control your computer in real time by simply talking to it. One of the most impressive releases of 2026.</p></div>
+      <p class="one">A new way to use your computer. You say or type what you want, and watch Skydive click, type and move through your apps in real time.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>14 December 2026 in the ChatGPT desktop app for macOS. Windows followed on 18 December.</li>
+        <li><b>Who gets it</b>Pro users outside the EEA, the UK and Switzerland, and all Business Premium users.</li>
+        <li><b>Speed</b>More than 10 times faster than ChatGPT's earlier computer use. It's powered by GPT-6.1 Terra, and in OpenAI's tests OSWorld tasks took about 2 minutes instead of 11.</li>
+        <li><b>What it does</b>Sees your screen, can draw on it to show what it's doing, and often starts the first step while you're still talking. You can jump in and change direction at any moment.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>This feels like the future: you talk, your computer does it, and you can redirect it live. It's one of the most impressive releases of the year and an easy S, even though it's Pro-only for now.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Repetitive clicking jobs across several apps.</li>
+        <li>Creative work where you direct and it does the clicking.</li>
+        <li>Hands-free help when you're busy.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> It controls your real computer. Watch what it does, don't leave it alone in banking or other sensitive accounts, and stop it as soon as something looks wrong.</p>
+
+      <h4>The official source</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">Meet Skydive</a>
+          <span class="pmeta">OpenAI · Dec 2026</span>
+          <span class="pdesc">The launch post: how it works, who gets it and what's coming next.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://deploymentsafety.openai.com/gpt-6-1-terra" target="_blank" rel="noopener">GPT-6.1 Terra System Card (Skydive appendix)</a>
+          <span class="pmeta">OpenAI · Dec 2026</span>
+          <span class="pdesc">The safety report for the model behind Skydive, including how it handles your screen and voice.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=PTuBIC_1tmc" target="_blank" rel="noopener">Meet Skydive in ChatGPT</a> <em>· OpenAI (official), 2 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=nZ7w6HxRoNU" target="_blank" rel="noopener">OpenAI Skydive Live Demo &amp; Use Cases</a> <em>· Varun Mayya, 19 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://unnati-23.github.io/ai-agent-words-guide/#t9" target="_blank" rel="noopener">Read my Skydive explainer in the 13 AI words guide</a></span></li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- PICK BY JOB -->
+<section class="block" id="pick">
+  <div class="wrap">
+    <span class="eyebrow">Part 04 · Pick by job</span>
+    <h2 class="display">Which agent for which job</h2>
+    <p class="intro">Find what you actually do. The first tool listed is my pick, and the second is the backup.</p>
+    <div class="pick">
+      <div><b>Everyday tasks, no code</b><p>Reports, spreadsheets, sorting files.</p><div class="order"><a href="#a2">Claude (Cowork)</a><a href="#a9">ChatGPT Work</a></div></div>
+      <div><b>Build an app</b><p>From an idea to a working product.</p><div class="order"><a href="#a4">OpenAI Codex</a><a href="#a7">Antigravity 2.0</a></div></div>
+      <div><b>Research &amp; big projects</b><p>Reports with sources, datasets, analysis.</p><div class="order"><a href="#a5">Perplexity Computer</a><a href="#a9">ChatGPT Work</a></div></div>
+      <div><b>Gmail &amp; Google Workspace</b><p>Inbox recaps, calendar, Drive files.</p><div class="order"><a href="#a8">Tasks in Gemini</a><a href="#a10">Claude Duet</a></div></div>
+      <div><b>Works while you're away</b><p>An agent that comes to you.</p><div class="order"><a href="#a11">OpenAI Dots</a><a href="#a10">Claude Duet</a></div></div>
+      <div><b>Totally free</b><p>No subscription at all.</p><div class="order"><a href="#a12">Meta Muse</a><a href="#a8">Tasks in Gemini</a></div></div>
+      <div><b>Business operations</b><p>Sales, invoices, team busywork.</p><div class="order"><a href="#a13">Grok Bot</a><a href="#a14">n8n 3.0</a></div></div>
+      <div><b>Custom automations</b><p>Your own workflows, your own rules.</p><div class="order"><a href="#a14">n8n 3.0</a><a href="#a1">OpenClaw</a></div></div>
+      <div><b>Phone calls &amp; support</b><p>A voice agent for your business.</p><div class="order"><a href="#a15">Fish Audio Agents</a></div></div>
+      <div><b>Use your computer by voice</b><p>Talk, and watch it happen.</p><div class="order"><a href="#a17">OpenAI Skydive</a></div></div>
+      <div><b>Healthcare apps</b><p>For developers only.</p><div class="order"><a href="#a16">MedGemma 2</a></div></div>
+      <div><b>Skip</b><p>Fun, or already covered by what you have.</p><div class="order"><a href="#a3">Moltbook</a><a href="#a6">Grok Build</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MONEY -->
+<section class="block" id="money">
+  <div class="wrap">
+    <span class="eyebrow">Part 05 · Worth your money?</span>
+    <h2 class="display">Start free, then pay once</h2>
+    <p class="intro">Most of the S-tier agents come inside a plan you may already have. Before you buy anything new, check what you already pay for.</p>
+    <div class="flow">
+      <div><b>1 · Start free</b>Try Muse, tasks in Gemini and the Antigravity free tier before paying for anything.</div>
+      <div><b>2 · One plan</b>Claude Pro and ChatGPT Plus each include several agents on this list. Pick one.</div>
+      <div><b>3 · Watch your limits</b>Agents use far more of your plan than chat. Start with small jobs.</div>
+      <div><b>4 · Least access</b>Connect only the accounts a task needs, and approve every payment yourself.</div>
+      <div><b>5 · Re-check</b>Three tools on this list changed name or merged this year. Check again in three months.</div>
+    </div>
+
+    <div class="pick" style="margin-top:26px">
+      <div><b>You pay for ChatGPT Plus</b><p>You already have ChatGPT Work, Dots and Codex. Skydive needs Pro.</p><div class="order"><a href="#a9">Work</a><a href="#a11">Dots</a><a href="#a4">Codex</a></div></div>
+      <div><b>You pay for Claude Pro</b><p>You already have Cowork, now built into Claude, plus Claude Duet and Claude Code.</p><div class="order"><a href="#a2">Cowork</a><a href="#a10">Duet</a></div></div>
+      <div><b>You live in Google's apps</b><p>Tasks in Gemini is free, and Antigravity has a free tier. Google AI Pro adds more usage.</p><div class="order"><a href="#a8">Tasks in Gemini</a><a href="#a7">Antigravity</a></div></div>
+      <div><b>The free stack</b><p>Meta Muse, tasks in Gemini, n8n on your own server, and OpenClaw if you're technical.</p><div class="order"><a href="#a12">Muse</a><a href="#a8">Gemini</a><a href="#a14">n8n</a><a href="#a1">OpenClaw</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECK -->
+<section class="block" id="check">
+  <div class="wrap">
+    <span class="eyebrow">Part 06 · Check it yourself</span>
+    <h2 class="display">The official sources</h2>
+    <p class="intro">Agents don't come with a single research paper. The best source is the company's own launch post, and many have been <b>updated since launch</b> with new plans, countries or names. Here's the one to read for each verdict.</p>
+    <ol class="plist">
+      <li><span class="pn">01</span><div><span class="ptopic">OpenClaw · B tier</span><a href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener">OpenClaw on GitHub</a><em>OpenClaw Foundation · updated Dec 2026</em></div></li>
+      <li><span class="pn">02</span><div><span class="ptopic">Claude Cowork · S tier</span><a href="https://claude.com/blog/cowork-is-now-claude" target="_blank" rel="noopener">Claude Cowork and chat are now one Claude</a><em>Anthropic · Sep 2026</em></div></li>
+      <li><span class="pn">03</span><div><span class="ptopic">Moltbook · D tier</span><a href="https://thenextweb.com/news/meta-acquires-moltbook-ai-agent-social-network" target="_blank" rel="noopener">Meta has bought Moltbook, the AI agent "social network"</a><em>The Next Web · Mar 2026</em></div></li>
+      <li><span class="pn">04</span><div><span class="ptopic">OpenAI Codex · S tier</span><a href="https://openai.com/index/introducing-the-codex-app/" target="_blank" rel="noopener">Introducing the Codex app</a><em>OpenAI · Feb 2026</em></div></li>
+      <li><span class="pn">05</span><div><span class="ptopic">Perplexity Computer · A tier</span><a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-computer" target="_blank" rel="noopener">Introducing Perplexity Computer</a><em>Perplexity · Feb 2026</em></div></li>
+      <li><span class="pn">06</span><div><span class="ptopic">Cursor, now Grok Build · C tier</span><a href="https://finance.yahoo.com/technology/ai/articles/cursor-name-gone-spacex-just-180245367.html" target="_blank" rel="noopener">The Cursor Name Is Gone. SpaceX Just Renamed It Grok Build</a><em>24/7 Wall St on Yahoo Finance · Dec 2026</em></div></li>
+      <li><span class="pn">07</span><div><span class="ptopic">Google Antigravity 2.0 · S tier</span><a href="https://antigravity.google/blog/introducing-google-antigravity-2-0" target="_blank" rel="noopener">Introducing Google Antigravity 2.0</a><em>Google · May 2026</em></div></li>
+      <li><span class="pn">08</span><div><span class="ptopic">Gemini Spark · A tier</span><a href="https://gemini.google/overview/agent/spark/" target="_blank" rel="noopener">Meet tasks in Gemini (formerly Spark)</a><em>Google · updated Nov 2026</em></div></li>
+      <li><span class="pn">09</span><div><span class="ptopic">ChatGPT Work · S tier</span><a href="https://openai.com/index/chatgpt-for-your-most-ambitious-work/" target="_blank" rel="noopener">ChatGPT is now a partner for your most ambitious work</a><em>OpenAI · Jul 2026, updated Dec 2026</em></div></li>
+      <li><span class="pn">10</span><div><span class="ptopic">Claude Duet · A tier</span><a href="https://claude.com/blog/claude-duet" target="_blank" rel="noopener">Introducing Claude Duet</a><em>Anthropic · Oct 2026, updated Dec 2026</em></div></li>
+      <li><span class="pn">11</span><div><span class="ptopic">OpenAI Dots · S tier</span><a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener">Introducing dots</a><em>OpenAI · Sep 2026, updated Dec 2026</em></div></li>
+      <li><span class="pn">12</span><div><span class="ptopic">Meta Muse · S tier</span><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener">Introducing Muse: The World's First Personal AI Agent Built for Everyone</a><em>Meta · Sep 2026, updated Dec 2026</em></div></li>
+      <li><span class="pn">13</span><div><span class="ptopic">Grok Bot · A tier</span><a href="https://x.ai/news/introducing-grok-bot" target="_blank" rel="noopener">Introducing Grok Bot</a><em>xAI · Aug 2026</em></div></li>
+      <li><span class="pn">14</span><div><span class="ptopic">n8n 3.0 · S tier</span><a href="https://blog.n8n.io/n8n-v3-is-here/" target="_blank" rel="noopener">n8n version 3 is now the stable release</a><em>n8n · Dec 2026</em></div></li>
+      <li><span class="pn">15</span><div><span class="ptopic">Fish Audio Agents · A tier</span><a href="https://fish.audio/blog/introducing-live-3" target="_blank" rel="noopener">Introducing Live 3: Built for the rhythm of conversation</a><em>Fish Audio · Nov 2026</em></div></li>
+      <li><span class="pn">16</span><div><span class="ptopic">MedGemma 2 · A tier</span><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" target="_blank" rel="noopener">Introducing MedGemma 2</a><em>Google Research · Dec 2026</em></div></li>
+      <li><span class="pn">17</span><div><span class="ptopic">OpenAI Skydive · S tier</span><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">Meet Skydive</a><em>OpenAI · Dec 2026</em></div></li>
+    </ol>
+
+    <div class="why" style="margin-top:22px">
+      <span class="eyebrow">How to read an agent launch post in 5 minutes</span>
+      <ol class="passes">
+        <li><b>The update note at the top.</b> Plans, countries and even names change after launch, and the newest facts are usually there.</li>
+        <li><b>Who gets it.</b> Which plan, which countries and which devices. Many agents start on the most expensive plan, in the US only.</li>
+        <li><b>What it can access, and when it asks.</b> Look for the safety or privacy section: what it does on its own, and what needs your approval.</li>
+      </ol>
+      <p>Remember: launch videos show the best run. Try every agent on a small, real task of your own before you trust it with anything important.</p>
+    </div>
+
+    <div class="teaser">
+      <span class="eyebrow">Coming next · AI Wrapped 2026</span>
+      <h3 class="display">Episode 3: open-weight AI models</h3>
+      <p>Tomorrow I'm ranking the open-weight AI models of 2026, the ones you can download and run yourself. See you in Episode 3. Missed Episode 1? <a href="https://unnati-23.github.io/ai-wrapped-2026-models/" target="_blank" rel="noopener">Read the AI model cheat sheet</a>.</p>
+      <a class="btn" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">Follow @aiwithunnati</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div class="cta-card">
+      <span class="eyebrow">AI Wrapped 2026</span>
+      <h3 class="display">Stop paying for demos</h3>
+      <p>I test the AI tools that launch every week and tell you which ones actually help your work, what's hype, and how to learn it for free. If that's useful to you, follow along.</p>
+      <a class="btn" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">Follow @aiwithunnati</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="name">Unnati Tripathi</div>
+    <div class="title">AI Educator &amp; Content Creator · CEO &amp; Co-Founder, Maester Labs</div>
+    <a href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">@aiwithunnati</a>
+    <p class="fine">Tiers are my personal opinion. Release dates, prices, plans and features come from each company's official launch posts, checked on 26 December 2026. Where no official post was available, the source is named. Speed and performance numbers are the companies' own claims. Prices, plans and even product names change often, so check the linked pages before you buy. Not sponsored by any AI company.</p>
+    <div class="copy">© 2026 Unnati Tripathi. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="totop" id="totop" href="#tiers">↑ Tier list</a>
+
+<script>
+(function(){
+  var b=document.getElementById('totop');
+  var m=document.getElementById('tiers');
+  window.addEventListener('scroll',function(){
+    b.classList.toggle('show',window.scrollY>m.offsetTop+600);
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
